@@ -1,13 +1,14 @@
-Name: Fida ur Rahman
-on: 
-   push:
-       branches: [main]
+name: Fida ur Rahman
+
+on:
+  push:
+    branches:
+      - main
 
 jobs:
-    demo:
-       runs-on: ubuntu-latest
-       steps:
-           - name: Greeting
-           run: echo "Hello From APna"
-                
+  demo:
+    runs-on: ubuntu-latest
 
+    steps:
+      - name: Greeting
+        run: echo "Hello From Apna"
